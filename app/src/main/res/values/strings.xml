@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Covid App</string>
+    <string name="uk_weekly_cases">Uk Weekly Cases</string>
+    <string name="sign_in_with_your_google_account_to_continue">Sign in With your google account to continue</string>
+    <string name="how_many_covid_vaccines_have_you_had">How many Covid Vaccines have you had?</string>
+    <string name="generate_covid_passport">Generate Covid Passport</string>
+
+    <string-array name="jabNum">
+        <item>Zero</item>
+        <item>One</item>
+        <item>Two</item>
+    </string-array>
+
+</resources>
